@@ -1,0 +1,29 @@
+.header {
+  padding: 24px 40px;
+  border-bottom: 1px solid #eee;
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.nav-link {
+  padding: 8px 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.nav-link:hover {
+  border-color: #111;
+}
+
+.nav-link.active {
+  background: #111;
+  color: #fff;
+  border-color: #111;
+}
