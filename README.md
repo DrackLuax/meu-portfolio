@@ -2,6 +2,7 @@
 
 Repositório oficial do protótipo do meu portfólio profissional, desenvolvido no 
 Figma como etapa de wireframe/design antes da construção do portfólio real.
+Utilizando Angular para desenvolvimento total do portifólio.
 
 ## 🔗 Link do Figma
 
@@ -12,6 +13,7 @@ Figma como etapa de wireframe/design antes da construção do portfólio real.
 - **Figma** — criação do wireframe e prototipagem das telas
 - **IAs generativas** — apoio na estruturação de conteúdo, redação da documentação e geração de prompts (Claude, Lovable)
 - **GitHub** — versionamento e disponibilização do projeto
+- **Angular** — desenvolvimento e aplicação
 
 ## 💡 Créditos e inspirações
 
