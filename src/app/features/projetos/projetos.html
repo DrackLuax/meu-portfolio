@@ -1,0 +1,40 @@
+<section class="pagina">
+  <a routerLink="/" class="voltar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Voltar para início</a>
+
+  <h1 class="titulo">Projetos</h1>
+  <p class="subtitulo">Suporte, redes e desenvolvimento</p>
+
+  <img src="assets/img/projetos.jpg" alt="" class="capa">
+
+  <div class="grade secao">
+    @for (p of projetos; track p.titulo) {
+      <article class="card projeto">
+        <div class="card-topo">
+          <strong>{{ p.titulo }}</strong>
+          <span>{{ p.tipo }}</span>
+        </div>
+        <p>{{ p.descricao }}</p>
+        <ul class="lista">
+          @for (d of p.destaques; track d) {
+            <li>{{ d }}</li>
+          }
+        </ul>
+        <ul class="tags">
+          @for (s of p.stack; track s) {
+            <li>{{ s }}</li>
+          }
+        </ul>
+        <a [href]="p.link" target="_blank" rel="noopener" class="botao">{{ p.rotuloLink }}</a>
+      </article>
+    }
+  </div>
+
+  <div class="secao">
+    <h2>Primeiros passos (2024)</h2>
+    <ul class="lista passos">
+      @for (p of primeirosPassos; track p) {
+        <li>{{ p }}</li>
+      }
+    </ul>
+  </div>
+</section>

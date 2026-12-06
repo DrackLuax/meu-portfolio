@@ -1,0 +1,23 @@
+.projeto {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.projeto .card-topo {
+  margin-bottom: 0;
+}
+
+.projeto .card-topo span {
+  text-align: right;
+}
+
+.projeto .botao {
+  align-self: flex-start;
+  margin-top: auto;
+}
+
+.passos {
+  font-size: 16px;
+  font-weight: 300;
+}
