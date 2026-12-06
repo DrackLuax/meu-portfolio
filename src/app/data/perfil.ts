@@ -25,9 +25,9 @@ export const PERFIL = {
   nome: 'Leonardo Fontinele',
   cargo: 'Técnico em Redes de Computadores',
   meta: 'Suporte de TI e Infraestrutura',
-  local: 'Campinorte (GO)',
+  local: 'Macapá (AP)',
   resumo:
-    'Técnico em Redes de Computadores pelo IFAP, com foco em suporte de TI, infraestrutura e operações de segurança. ' +
+    'Técnico em Redes de Computadores pelo IFAP, atuando em suporte de TI e infraestrutura, no caminho para DevSecOps: automatizar infraestrutura, construir pipelines de entrega e colocar segurança em cada etapa. ' +
     'No estágio na Cabo Norte, configurei a rede do escritório, montei computadores e dei suporte no dia a dia. ' +
     'Também desenvolvo aplicações web com Angular e NestJS, o que me ajuda a entender os sistemas que preciso manter e proteger.',
 };
@@ -58,16 +58,16 @@ export const CONTATOS: Contato[] = [
 export const OBJETIVO = {
   texto:
     'Conquistar minha primeira vaga em suporte de TI (N1/N2) para ganhar experiência em ambientes reais ' +
-    'e evoluir para a área de segurança, como analista de SOC.',
-  areas: ['Suporte N1/N2', 'Service Desk', 'Help Desk', 'Infraestrutura', 'NOC', 'SOC'],
+    'e evoluir para Infraestrutura, Cloud e DevSecOps.',
+  areas: ['Suporte N1/N2', 'Service Desk', 'Help Desk', 'Infraestrutura', 'Cloud', 'DevOps'],
   disponibilidade:
-    'Presencial em Campinorte, Uruaçu e cidades da região do norte de Goiás, ou remoto.',
+    'Presencial em Macapá (AP) ou remoto. A partir de 2027, também no norte de Goiás (Campinorte, Uruaçu e região).',
   foco: [
+    'Cisco Network Technician (NetAcad)',
     'Fortinet Certified Fundamentals (FCF) em Cibersegurança',
     'Administração Linux (Linux Foundation LFS101)',
-    'Laboratório de Active Directory e help desk (Windows Server, GPO, osTicket)',
-    'Trilha Cisco Junior Cybersecurity Analyst',
-    'Laboratório de SOC com Wazuh, Sysmon e MITRE ATT&CK',
+    'Docker e pipelines de CI/CD com segurança (GitHub Actions, Trivy, Gitleaks)',
+    'Cloud AWS (Cloud Practitioner)',
   ],
 };
 
@@ -105,14 +105,14 @@ export const PROJETOS: Projeto[] = [
     titulo: 'Portfólio de Suporte e Redes',
     tipo: 'Laboratórios e scripts',
     descricao:
-      'Laboratórios de rede no Cisco Packet Tracer, casos de troubleshooting documentados como problema, diagnóstico e solução, ' +
-      'e scripts para agilizar o suporte.',
+      'Laboratórios de rede Cisco com configurações de referência, laboratório de Active Directory com help desk, ' +
+      'ferramentas de suporte em PowerShell e Python com testes automatizados e uma base de conhecimento de suporte.',
     destaques: [
-      'VLANs por setor em switch Cisco 2960, com teste de isolamento',
-      'Simulação de acesso por fibra (FTTH) com roteador Cisco 1941',
-      'Script PowerShell que gera o inventário da máquina para o chamado',
+      'VLANs, roteamento entre VLANs, DHCP e ACL em equipamentos Cisco, com plano de testes',
+      'Scripts PowerShell de inventário e diagnóstico de rede; calculadora de sub-redes em Python com 17 testes',
+      'Integração contínua no GitHub Actions (pytest, pyflakes e PSScriptAnalyzer)',
     ],
-    stack: ['Cisco Packet Tracer', 'VLAN', 'FTTH', 'PowerShell'],
+    stack: ['Cisco IOS', 'Active Directory', 'PowerShell', 'Python', 'GitHub Actions'],
     link: 'https://github.com/DrackLuax/suporte-ti-redes-portfolio',
     rotuloLink: 'Ver no GitHub',
   },

@@ -1,58 +1,45 @@
-# Portfólio Profissional · Leonardo Fontinele
+# Professional Portfolio · Leonardo Fontinele
 
-Meu portfólio profissional: suporte de TI, infraestrutura e segurança, com experiência, projetos e formação.
-O design começou como wireframe no Figma e o site foi desenvolvido em Angular.
+[![Deploy](https://github.com/DrackLuax/meu-portfolio/actions/workflows/deploy.yml/badge.svg)](https://github.com/DrackLuax/meu-portfolio/actions/workflows/deploy.yml)
+![Angular](https://img.shields.io/badge/Angular-DD0031?logo=angular&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white)
 
-**Acesse:** https://drackluax.github.io/meu-portfolio/
+My professional portfolio (in Portuguese): IT support and infrastructure on the path to DevSecOps, with experience, projects and education. The design started as a wireframe in Figma and the site was built with Angular.
 
-## ▶️ Rodar localmente
+**Live site:** https://drackluax.github.io/meu-portfolio/
+
+## Running locally
 
 ```bash
 npm install
-npm start
+npm start        # http://localhost:4200
 ```
 
-Abra http://localhost:4200. O conteúdo (textos, projetos, formação e contatos) fica em `src/app/data/perfil.ts`.
+All content (text, projects, education and contacts) lives in one file: `src/app/data/perfil.ts`.
 
-## 🚀 Publicação
+## Deployment
 
-A cada push na branch `main`, o GitHub Actions (`.github/workflows/deploy.yml`) gera o site estático e publica no GitHub Pages.
+On every push to `main`, a GitHub Actions workflow (`.github/workflows/deploy.yml`) builds the static site, prerenders the routes and publishes it to GitHub Pages.
 
-## 🔗 Link do Figma
+## Design
 
-[Acessar protótipo no Figma](https://www.figma.com/design/SEf3NGj05l9Z3ILcBdK1cU/Wireframe---Portif%C3%B3lio?node-id=0-1&t=o37n3wAOkDBpEFn1-1)
+- [Figma wireframe](https://www.figma.com/design/SEf3NGj05l9Z3ILcBdK1cU/Wireframe---Portif%C3%B3lio?node-id=0-1&t=o37n3wAOkDBpEFn1-1)
+- Visual direction inspired by [Personal Portfolio 004](https://dribbble.com/shots/20364669-Personal-Portifolio-004) on Dribbble
 
-## 🛠️ Ferramentas utilizadas
+## Tools
 
-- **Figma** — criação do wireframe e prototipagem das telas
-- **IAs generativas** — apoio na estruturação de conteúdo, redação da documentação e geração de prompts (Claude, Lovable)
-- **GitHub** — versionamento e disponibilização do projeto
-- **Angular** — desenvolvimento e aplicação
+- **Figma:** wireframe and screen prototyping
+- **Angular:** application development
+- **GitHub Actions and Pages:** build and hosting
+- **Generative AI:** help with content structure, documentation and prompts (Claude, Lovable)
 
-## 💡 Créditos e inspirações
+## Screenshots
 
-Layout e direção visual inspirados em referências pesquisadas no Dribbble, utilizadas como base para a estrutura e estilo do protótipo no Figma.
+<img width="824" alt="Portfolio home page" src="https://github.com/user-attachments/assets/038a0f9e-eb4c-4591-8573-86f01c4e32c7" />
+<img width="822" alt="Portfolio section" src="https://github.com/user-attachments/assets/90899fa5-5aaa-4d5d-b7ea-447a8bb5fb41" />
+<img width="829" alt="Portfolio section" src="https://github.com/user-attachments/assets/6fa9a484-6ad7-489a-b542-7a2ebe971d9f" />
+<img width="826" alt="Portfolio section" src="https://github.com/user-attachments/assets/6a2f3681-b878-4b95-b281-a497ddfd6d6a" />
 
-- [Personal Portfolio 004](https://dribbble.com/shots/20364669-Personal-Portifolio-004)
+## Author
 
-## 🎓 Formação
-
-- Programação Full Stack — SENAI / Programa Autonomia e Renda Petrobras
-- Redes de Computadores — IFAP
-
-## 👤 Autoria
-
-**Leonardo Picanço Queiroz Fontinele**
-
-## 📬 Contato
-
-- E-mail: leonardoqfontinele@gmail.com
-- LinkedIn: [linkedin.com/in/leonardofontinele](https://www.linkedin.com/in/leonardofontinele/)
-- GitHub: [github.com/DrackLuax](https://github.com/DrackLuax)
-
-## Prints
-
-<img width="824" height="825" alt="Captura de tela 2026-09-03 210945" src="https://github.com/user-attachments/assets/038a0f9e-eb4c-4591-8573-86f01c4e32c7" />
-<img width="822" height="824" alt="Captura de tela 2026-09-03 212401" src="https://github.com/user-attachments/assets/90899fa5-5aaa-4d5d-b7ea-447a8bb5fb41" />
-<img width="829" height="824" alt="Captura de tela 2026-09-03 212351" src="https://github.com/user-attachments/assets/6fa9a484-6ad7-489a-b542-7a2ebe971d9f" />
-<img width="826" height="824" alt="Captura de tela 2026-09-03 212331" src="https://github.com/user-attachments/assets/6a2f3681-b878-4b95-b281-a497ddfd6d6a" />```
+**Leonardo Picanço Queiroz Fontinele** · [LinkedIn](https://www.linkedin.com/in/leonardofontinele/) · [GitHub](https://github.com/DrackLuax) · leonardoqfontinele@gmail.com
