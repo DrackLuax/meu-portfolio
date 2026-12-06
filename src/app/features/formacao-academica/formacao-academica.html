@@ -1,1 +1,62 @@
-<p>formacao-academica works!</p>
+<section class="pagina">
+  <img src="assets/img/projeto3.webp" alt="" class="banner">
+
+  <div class="secao">
+    <h1 class="titulo-secao">Formação</h1>
+    <div class="grade">
+      @for (f of formacao; track f.titulo) {
+        <article class="card">
+          <div class="card-topo">
+            <strong>{{ f.titulo }}</strong>
+            <span class="periodo">{{ f.periodo }}</span>
+          </div>
+          <p class="local">{{ f.local }}</p>
+          <p>{{ f.descricao }}</p>
+        </article>
+      }
+    </div>
+  </div>
+
+  <div class="secao tres">
+    <div>
+      <h2 class="rotulo">Cursos</h2>
+      <ul class="itens">
+        @for (c of cursos; track c.titulo) {
+          <li><strong>{{ c.titulo }}</strong><span>{{ c.local }} · {{ c.periodo }}</span></li>
+        }
+      </ul>
+    </div>
+    <div>
+      <h2 class="rotulo">Conquistas</h2>
+      <ul class="itens">
+        @for (c of conquistas; track c.titulo) {
+          <li><strong>{{ c.titulo }}</strong><span>{{ c.local }} · {{ c.periodo }}</span></li>
+        }
+      </ul>
+    </div>
+    <div>
+      <h2 class="rotulo">Idiomas</h2>
+      <ul class="itens">
+        @for (i of idiomas; track i) {
+          <li><strong>{{ i }}</strong></li>
+        }
+      </ul>
+    </div>
+  </div>
+
+  <div class="secao">
+    <h2 class="titulo-secao">Habilidades</h2>
+    <div class="habilidades">
+      @for (h of habilidades; track h.area) {
+        <div class="linha">
+          <h3>{{ h.area }}</h3>
+          <ul class="tags">
+            @for (i of h.itens; track i) {
+              <li>{{ i }}</li>
+            }
+          </ul>
+        </div>
+      }
+    </div>
+  </div>
+</section>

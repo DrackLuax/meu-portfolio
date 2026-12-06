@@ -1,1 +1,44 @@
-<p>experiencia works!</p>
+<section class="pagina">
+  <img src="assets/img/projeto2.webp" alt="" class="banner">
+
+  <div class="secao">
+    <h1 class="titulo-secao">Experiência</h1>
+    <article class="card experiencia">
+      <div class="card-topo">
+        <strong>{{ experiencia.titulo }}</strong>
+        <span class="periodo">{{ experiencia.periodo }}</span>
+      </div>
+      <p class="local">{{ experiencia.local }}</p>
+      <ul class="lista">
+        @for (t of experiencia.tarefas; track t) {
+          <li>{{ t }}</li>
+        }
+      </ul>
+      <a [href]="experiencia.link" target="_blank" rel="noopener" class="botao">Ver o site da empresa ↗</a>
+    </article>
+  </div>
+
+  <div class="secao">
+    <h2 class="titulo-secao">Projetos</h2>
+    <div class="grade">
+      @for (p of projetos; track p.titulo) {
+        <article class="card projeto">
+          <p class="rotulo">{{ p.tipo }}</p>
+          <h3>{{ p.titulo }}</h3>
+          <p>{{ p.descricao }}</p>
+          <ul class="lista">
+            @for (d of p.destaques; track d) {
+              <li>{{ d }}</li>
+            }
+          </ul>
+          <ul class="tags">
+            @for (s of p.stack; track s) {
+              <li>{{ s }}</li>
+            }
+          </ul>
+          <a [href]="p.link" target="_blank" rel="noopener" class="botao">{{ p.rotuloLink }} ↗</a>
+        </article>
+      }
+    </div>
+  </div>
+</section>

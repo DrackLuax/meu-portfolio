@@ -1,0 +1,33 @@
+.experiencia {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.experiencia .botao {
+  align-self: flex-start;
+  margin-top: 16px;
+}
+
+.projeto {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.projeto .rotulo {
+  margin: 0;
+  color: var(--acento);
+}
+
+.projeto h3 {
+  font-family: var(--serif);
+  font-size: 20px;
+  font-weight: 600;
+  margin: -4px 0 0;
+}
+
+.projeto .botao {
+  align-self: flex-start;
+  margin-top: auto;
+}
