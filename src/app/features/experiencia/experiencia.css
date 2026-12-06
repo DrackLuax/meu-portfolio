@@ -1,24 +1,4 @@
-.card .botao {
-  margin-top: 16px;
-}
-
-.projeto {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
-.projeto .card-topo {
-  margin-bottom: 0;
-}
-
-.projeto .card-topo span {
-  color: #777;
-  font-size: 13px;
-  text-align: right;
-}
-
-.projeto .botao {
-  align-self: flex-start;
-  margin-top: auto;
+.lista {
+  font-size: 16px;
+  font-weight: 300;
 }

@@ -1,6 +1,6 @@
 import { Component } from '@angular/core';
 import { RouterLink } from '@angular/router';
-import { CONTATOS, OBJETIVO } from '../../data/perfil';
+import { IDIOMAS, OBJETIVO, SOBRE } from '../../data/perfil';
 
 @Component({
   imports: [RouterLink],
@@ -9,7 +9,7 @@ import { CONTATOS, OBJETIVO } from '../../data/perfil';
   templateUrl: './objetivo-profissional.html',
 })
 export class ObjetivoProfissional {
+  readonly sobre = SOBRE;
   readonly objetivo = OBJETIVO;
-  readonly linkedin = CONTATOS[0].link;
-  readonly whatsapp = CONTATOS[1].link;
+  readonly idiomas = IDIOMAS;
 }

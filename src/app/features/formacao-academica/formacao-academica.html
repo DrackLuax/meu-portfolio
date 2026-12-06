@@ -1,23 +1,22 @@
 <section class="pagina">
-  <img src="assets/img/projeto3.png" alt="Formação" class="banner">
+  <a routerLink="/" class="voltar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Voltar para início</a>
 
-  <div class="bloco">
-    <h1>Formação</h1>
-    <div class="grade">
-      @for (f of formacao; track f.titulo) {
-        <div class="card">
-          <div class="card-topo">
-            <strong>{{ f.titulo }}</strong>
-            <span>{{ f.periodo }}</span>
-          </div>
-          <p class="local">{{ f.local }}</p>
-          <p>{{ f.descricao }}</p>
+  <h1 class="titulo">Formação</h1>
+  <p class="subtitulo">Estudos, cursos e habilidades</p>
+
+  <img src="assets/img/formacao.jpg" alt="" class="capa">
+
+  <div class="grade secao">
+    @for (f of formacao; track f.titulo) {
+      <div class="card">
+        <div class="card-topo">
+          <strong>{{ f.titulo }}</strong>
+          <span>{{ f.periodo }}</span>
         </div>
-      }
-    </div>
-  </div>
-
-  <div class="grade bloco">
+        <p class="instituicao">{{ f.local }}</p>
+        <p>{{ f.descricao }}</p>
+      </div>
+    }
     <div class="card">
       <div class="card-topo"><strong>Cursos</strong></div>
       <ul class="lista">
@@ -27,24 +26,21 @@
       </ul>
     </div>
     <div class="card">
-      <div class="card-topo"><strong>Conquistas e idiomas</strong></div>
+      <div class="card-topo"><strong>Conquistas</strong></div>
       <ul class="lista">
         @for (c of conquistas; track c.titulo) {
           <li>{{ c.titulo }} na {{ c.local }} ({{ c.periodo }})</li>
-        }
-        @for (i of idiomas; track i) {
-          <li>{{ i }}</li>
         }
       </ul>
     </div>
   </div>
 
-  <div class="bloco">
+  <div class="secao">
     <h2>Habilidades</h2>
     <div class="habilidades">
       @for (h of habilidades; track h.area) {
-        <div class="card">
-          <div class="card-topo"><strong>{{ h.area }}</strong></div>
+        <div class="linha">
+          <strong>{{ h.area }}</strong>
           <ul class="tags">
             @for (i of h.itens; track i) {
               <li>{{ i }}</li>

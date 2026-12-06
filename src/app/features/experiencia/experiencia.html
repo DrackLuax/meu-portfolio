@@ -1,46 +1,23 @@
 <section class="pagina">
-  <img src="assets/img/projeto2.png" alt="Experiência e Projetos" class="banner">
+  <a routerLink="/" class="voltar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Voltar para início</a>
 
-  <div class="bloco">
-    <h1>Experiência</h1>
-    <div class="card">
-      <div class="card-topo">
-        <strong>{{ experiencia.titulo }}</strong>
-        <span>{{ experiencia.periodo }}</span>
-      </div>
-      <p class="local">{{ experiencia.local }}</p>
-      <ul class="lista">
-        @for (t of experiencia.tarefas; track t) {
-          <li>{{ t }}</li>
-        }
-      </ul>
-      <a [href]="experiencia.link" target="_blank" rel="noopener" class="botao">Site da empresa</a>
-    </div>
-  </div>
+  <h1 class="titulo">Experiência</h1>
+  <p class="subtitulo">{{ experiencia.titulo }}, {{ experiencia.periodo }}</p>
 
-  <div class="bloco">
-    <h2>Projetos</h2>
-    <div class="grade">
-      @for (p of projetos; track p.titulo) {
-        <div class="card projeto">
-          <div class="card-topo">
-            <strong>{{ p.titulo }}</strong>
-            <span>{{ p.tipo }}</span>
-          </div>
-          <p>{{ p.descricao }}</p>
-          <ul class="lista">
-            @for (d of p.destaques; track d) {
-              <li>{{ d }}</li>
-            }
-          </ul>
-          <ul class="tags">
-            @for (s of p.stack; track s) {
-              <li>{{ s }}</li>
-            }
-          </ul>
-          <a [href]="p.link" target="_blank" rel="noopener" class="botao">{{ p.rotuloLink }}</a>
-        </div>
+  <img src="assets/img/experiencia.jpg" alt="" class="capa">
+
+  <div class="secao">
+    <h2>{{ experiencia.local }}</h2>
+    <p>
+      No estágio cuido da parte de tecnologia da empresa: da rede e dos computadores ao suporte para quem
+      trabalha no escritório, além do site que coloquei no ar.
+    </p>
+    <ul class="lista">
+      @for (t of experiencia.tarefas; track t) {
+        <li>{{ t }}</li>
       }
-    </div>
+    </ul>
   </div>
+
+  <a [href]="experiencia.link" target="_blank" rel="noopener" class="botao">Ver o site da empresa</a>
 </section>

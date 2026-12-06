@@ -1,5 +1,28 @@
+.instituicao {
+  color: var(--cinza) !important;
+  margin-bottom: 8px !important;
+}
+
 .habilidades {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
+  border-top: 1px solid var(--linha);
+}
+
+.linha {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--linha);
+}
+
+.linha strong {
+  font-size: 15px;
+  padding-top: 3px;
+}
+
+@media (max-width: 760px) {
+  .linha {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
 }
