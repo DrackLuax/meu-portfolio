@@ -1,0 +1,14 @@
+<footer class="rodape">
+  <a routerLink="/" class="nome">{{ nome }}</a>
+
+  <nav class="contatos" aria-label="Contatos">
+    @for (c of contatos; track c.rotulo) {
+      <a [href]="c.link" [attr.target]="c.link.startsWith('http') ? '_blank' : null" rel="noopener" class="contato">{{ c.rotulo }}</a>
+    }
+  </nav>
+
+  <a [routerLink]="proxima().rota" class="proxima">
+    Próximo: {{ proxima().titulo }}
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+  </a>
+</footer>

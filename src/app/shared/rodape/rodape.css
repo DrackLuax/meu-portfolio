@@ -1,0 +1,68 @@
+.rodape {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 16px;
+  max-width: 1120px;
+  margin: 40px auto 0;
+  padding: 32px 40px 40px;
+  border-top: 1px solid var(--linha);
+}
+
+.nome {
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.contatos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.contato,
+.proxima {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border: 1px solid var(--preto);
+  border-radius: 6px;
+  font-size: 12px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.contato {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.proxima {
+  justify-self: end;
+}
+
+.contato:hover,
+.proxima:hover {
+  background: var(--preto);
+  color: #fff;
+}
+
+.proxima svg {
+  transition: transform 0.2s;
+}
+
+.proxima:hover svg {
+  transform: translateX(3px);
+}
+
+@media (max-width: 860px) {
+  .rodape {
+    grid-template-columns: 1fr;
+    padding: 28px 20px 32px;
+  }
+
+  .proxima {
+    justify-self: start;
+  }
+}
