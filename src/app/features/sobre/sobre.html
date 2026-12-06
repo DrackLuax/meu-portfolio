@@ -1,31 +1,29 @@
-<section class="sobre">
-  <div class="sobre-info">
+<section class="inicio">
+  <div class="lado">
     <div class="perfil">
-      <img src="assets/img/avatar.png" alt="Foto de Leonardo Fontinele" class="avatar">
+      <img src="assets/img/avatar.jpg" alt="Foto de Leonardo Fontinele" class="avatar" width="96" height="96">
       <div>
         <h1 class="nome">{{ perfil.nome }}</h1>
-        <p class="cargo">{{ perfil.meta }} - {{ perfil.local }}</p>
+        <p class="local">{{ perfil.local }}</p>
       </div>
     </div>
 
-    <div class="bloco">
-      <h2>Formação</h2>
-      <p>
-        Técnico em Redes de Computadores (IFAP)<br>
-        Programador Full Stack (SENAI)
+    <div>
+      <h2 class="rotulo">Formação</h2>
+      <p class="formacao">
+        Técnico em Redes de Computadores<br>
+        Programador Full Stack (SENAI)<br>
+        Suporte de TI e Infraestrutura
       </p>
     </div>
 
-    <div class="contatos">
+    <nav class="contatos" aria-label="Contatos">
       @for (c of contatos; track c.rotulo) {
-        <a [href]="c.link" [attr.target]="c.link.startsWith('http') ? '_blank' : null" rel="noopener" class="botao">{{ c.rotulo }}</a>
+        <a [href]="c.link" [attr.target]="c.link.startsWith('http') ? '_blank' : null" rel="noopener" class="contato">{{ c.rotulo }}</a>
       }
-    </div>
+    </nav>
 
-    <div class="bloco">
-      <h2>Resumo</h2>
-      <p class="resumo">{{ perfil.resumo }}</p>
-
+    <div class="cards">
       @for (d of destaques; track d.titulo) {
         <div class="card">
           <div class="card-topo">
@@ -38,12 +36,15 @@
     </div>
   </div>
 
-  <div class="sobre-imagens">
-    @for (l of links; track l.rota) {
-      <a [routerLink]="l.rota" class="link-imagem">
-        <img [src]="l.imagem" [alt]="l.texto" class="imagem">
-        <span class="ver">{{ l.texto }}</span>
+  <nav class="mosaico" aria-label="Seções do portfólio">
+    @for (p of paginas; track p.rota; let i = $index) {
+      <a [routerLink]="p.rota" class="bloco" [class.alto]="i === 1">
+        <img [src]="p.imagem" alt="" class="imagem">
+        <span class="etiqueta">
+          {{ p.titulo }}
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </span>
       </a>
     }
-  </div>
+  </nav>
 </section>

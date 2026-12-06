@@ -173,6 +173,18 @@ export const PROJETOS: Projeto[] = [
   },
 ];
 
+export const PRIMEIROS_PASSOS: string[] = [
+  'Primeiro programa em Portugol, para aprender lógica de programação',
+  'Simulação da lógica de uma placa Arduino em plataforma low-code antes de rodar no hardware',
+  'Robô em Python de compra e venda em ambiente simulado',
+  'Primeiro contato com Java, no NetBeans',
+];
+
+export const SOBRE =
+  'Tenho formação técnica pelo IFAP em Redes de Computadores e em Programação Full Stack pelo SENAI, ' +
+  'realizada através do Programa Autonomia e Renda Petrobras. Uno a base em infraestrutura e conectividade ' +
+  'com desenvolvimento de software, e hoje meu foco é suporte de TI, infraestrutura e segurança.';
+
 export const FORMACAO: Item[] = [
   {
     titulo: 'Técnico em Redes de Computadores',
@@ -198,7 +210,7 @@ export const CONQUISTAS: Item[] = [
   { titulo: 'Medalha de Ouro', local: 'Olimpíada Nacional de Ciências (ONC)', periodo: '2024' },
 ];
 
-export const IDIOMAS = ['Português (nativo)', 'Inglês intermediário (B1)'];
+export const IDIOMAS = ['Português (nativo)', 'Inglês intermediário (B1)', 'Espanhol básico'];
 
 export const HABILIDADES: { area: string; itens: string[] }[] = [
   {
@@ -218,4 +230,11 @@ export const HABILIDADES: { area: string; itens: string[] }[] = [
     area: 'Desenvolvimento',
     itens: ['TypeScript', 'JavaScript', 'Angular', 'NestJS', 'Node.js', 'Git'],
   },
+];
+
+export const PAGINAS = [
+  { rota: '/objetivo-profissional', titulo: 'Sobre e objetivo', imagem: 'assets/img/sobre.jpg' },
+  { rota: '/experiencia', titulo: 'Experiência', imagem: 'assets/img/experiencia.jpg' },
+  { rota: '/projetos', titulo: 'Projetos', imagem: 'assets/img/projetos.jpg' },
+  { rota: '/formacao-academica', titulo: 'Formação', imagem: 'assets/img/formacao.jpg' },
 ];
