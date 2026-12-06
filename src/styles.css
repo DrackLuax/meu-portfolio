@@ -1,15 +1,214 @@
+:root {
+  --tinta: #141414;
+  --tinta-suave: #4a4a4a;
+  --tinta-fraca: #767676;
+  --linha: #e4e1dc;
+  --fundo: #ffffff;
+  --superficie: #faf8f5;
+  --acento: #7a4b24;
+  --serif: 'Lora', Georgia, 'Times New Roman', serif;
+  --raio: 10px;
+}
+
 * {
   box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   margin: 0;
-  font-family: 'Inter', sans-serif;
-  color: #111;
-  background: #fff;
+  font-family: 'Inter', system-ui, sans-serif;
+  color: var(--tinta);
+  background: var(--fundo);
+  -webkit-font-smoothing: antialiased;
 }
 
 a {
   color: inherit;
   text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+:focus-visible {
+  outline: 2px solid var(--acento);
+  outline-offset: 3px;
+}
+
+/* ---------- estrutura das páginas ---------- */
+
+.pagina {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 40px 40px 72px;
+}
+
+.banner {
+  width: 100%;
+  aspect-ratio: 2087 / 753;
+  object-fit: cover;
+  border-radius: var(--raio);
+  margin-bottom: 40px;
+}
+
+.secao {
+  margin-top: 48px;
+}
+
+.secao:first-of-type {
+  margin-top: 0;
+}
+
+.titulo-secao {
+  font-family: var(--serif);
+  font-size: 26px;
+  font-weight: 600;
+  margin: 0 0 20px;
+}
+
+.rotulo {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--tinta-fraca);
+  margin: 0 0 8px;
+}
+
+.texto {
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--tinta-suave);
+  max-width: 68ch;
+  margin: 0;
+}
+
+/* ---------- componentes reaproveitados ---------- */
+
+.botao {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  background: var(--fundo);
+  transition: border-color 0.15s, background 0.15s, color 0.15s;
+}
+
+.botao:hover {
+  border-color: var(--tinta);
+}
+
+.botao.cheio {
+  background: var(--tinta);
+  border-color: var(--tinta);
+  color: #fff;
+}
+
+.botao.cheio:hover {
+  background: #333;
+}
+
+.card {
+  border: 1px solid var(--linha);
+  border-radius: var(--raio);
+  padding: 20px;
+  background: var(--fundo);
+}
+
+.card-topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 6px;
+}
+
+.card-topo strong {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.periodo {
+  font-size: 13px;
+  color: var(--tinta-fraca);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.card .local {
+  font-size: 13px;
+  color: var(--tinta-fraca);
+  margin: 0 0 10px;
+}
+
+.card p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--tinta-suave);
+  margin: 0;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.tags li {
+  font-size: 12px;
+  font-weight: 500;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--superficie);
+  border: 1px solid var(--linha);
+  color: var(--tinta-suave);
+}
+
+.lista {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--tinta-suave);
+}
+
+.lista li + li {
+  margin-top: 6px;
+}
+
+.grade {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+@media (max-width: 760px) {
+  .pagina {
+    padding: 24px 20px 56px;
+  }
+
+  .banner {
+    margin-bottom: 28px;
+  }
+
+  .grade {
+    grid-template-columns: 1fr;
+  }
+
+  .titulo-secao {
+    font-size: 22px;
+  }
 }
