@@ -1,28 +1,40 @@
 <section class="inicio">
-  <div class="lado">
-    <div class="perfil">
-      <img src="assets/img/avatar.jpg" alt="Foto de Leonardo Fontinele" class="avatar" width="96" height="96">
-      <div>
-        <h1 class="nome">{{ perfil.nome }}</h1>
-        <p class="local">{{ perfil.local }}</p>
+  <header class="topo">
+    <img src="assets/img/avatar.jpg" alt="Foto de Leonardo Fontinele" class="avatar" width="128" height="128">
+    <div class="apresentacao">
+      <h1 class="nome">{{ perfil.nome }}</h1>
+      <p class="cargo">Técnico em Redes de Computadores<span class="separador"></span>Suporte de TI e Infraestrutura</p>
+      <p class="local">{{ perfil.local }}</p>
+
+      <div class="acoes">
+        <a href="assets/curriculo-leonardo-fontinele.pdf" download="Curriculo_Leonardo_Fontinele.pdf" class="curriculo">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>
+          Baixar currículo
+        </a>
+        @for (c of contatos; track c.rotulo) {
+          <a [href]="c.link" [attr.target]="c.link.startsWith('http') ? '_blank' : null" rel="noopener" class="contato">{{ c.rotulo }}</a>
+        }
       </div>
     </div>
+  </header>
 
-    <div>
-      <h2 class="rotulo">Formação</h2>
-      <p class="formacao">
-        Técnico em Redes de Computadores<br>
-        Programador Full Stack (SENAI)<br>
-        Suporte de TI e Infraestrutura
-      </p>
-    </div>
+  <nav class="mosaico" aria-label="Seções do portfólio">
+    @for (p of paginas; track p.rota) {
+      <a [routerLink]="p.rota" class="bloco">
+        <img [src]="p.imagem" alt="" class="imagem">
+        <span class="etiqueta">
+          <span class="etiqueta-texto">
+            <strong>{{ p.titulo }}</strong>
+            <small>{{ p.descricao }}</small>
+          </span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </span>
+      </a>
+    }
+  </nav>
 
-    <nav class="contatos" aria-label="Contatos">
-      @for (c of contatos; track c.rotulo) {
-        <a [href]="c.link" [attr.target]="c.link.startsWith('http') ? '_blank' : null" rel="noopener" class="contato">{{ c.rotulo }}</a>
-      }
-    </nav>
-
+  <div class="destaques">
+    <h2 class="rotulo">Destaques</h2>
     <div class="cards">
       @for (d of destaques; track d.titulo) {
         <div class="card">
@@ -34,22 +46,5 @@
         </div>
       }
     </div>
-
-    <a href="assets/curriculo-leonardo-fontinele.pdf" download="Curriculo_Leonardo_Fontinele.pdf" class="curriculo">
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>
-      Baixar currículo
-    </a>
   </div>
-
-  <nav class="mosaico" aria-label="Seções do portfólio">
-    @for (p of paginas; track p.rota; let i = $index) {
-      <a [routerLink]="p.rota" class="bloco" [class.alto]="i === 1">
-        <img [src]="p.imagem" alt="" class="imagem">
-        <span class="etiqueta">
-          {{ p.titulo }}
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </span>
-      </a>
-    }
-  </nav>
 </section>

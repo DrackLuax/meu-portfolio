@@ -233,8 +233,8 @@ export const HABILIDADES: { area: string; itens: string[] }[] = [
 ];
 
 export const PAGINAS = [
-  { rota: '/objetivo-profissional', titulo: 'Sobre e objetivo', imagem: 'assets/img/sobre.jpg' },
-  { rota: '/experiencia', titulo: 'Experiência', imagem: 'assets/img/experiencia.jpg' },
-  { rota: '/projetos', titulo: 'Projetos', imagem: 'assets/img/projetos.jpg' },
-  { rota: '/formacao-academica', titulo: 'Formação', imagem: 'assets/img/formacao.jpg' },
+  { rota: '/objetivo-profissional', titulo: 'Sobre e objetivo', descricao: 'Quem sou e onde quero chegar', imagem: 'assets/img/sobre.jpg' },
+  { rota: '/experiencia', titulo: 'Experiência', descricao: 'Estágio em TI na Cabo Norte', imagem: 'assets/img/experiencia.jpg' },
+  { rota: '/projetos', titulo: 'Projetos', descricao: 'Suporte, redes e desenvolvimento', imagem: 'assets/img/projetos.jpg' },
+  { rota: '/formacao-academica', titulo: 'Formação', descricao: 'Cursos, conquistas e habilidades', imagem: 'assets/img/formacao.jpg' },
 ];
