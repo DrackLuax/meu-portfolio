@@ -1,29 +1,12 @@
-:root {
-  --tinta: #141414;
-  --tinta-suave: #4a4a4a;
-  --tinta-fraca: #767676;
-  --linha: #e4e1dc;
-  --fundo: #ffffff;
-  --superficie: #faf8f5;
-  --acento: #7a4b24;
-  --serif: 'Lora', Georgia, 'Times New Roman', serif;
-  --raio: 10px;
-}
-
 * {
   box-sizing: border-box;
 }
 
-html {
-  scroll-behavior: smooth;
-}
-
 body {
   margin: 0;
-  font-family: 'Inter', system-ui, sans-serif;
-  color: var(--tinta);
-  background: var(--fundo);
-  -webkit-font-smoothing: antialiased;
+  font-family: 'Inter', sans-serif;
+  color: #111;
+  background: #fff;
 }
 
 a {
@@ -36,126 +19,86 @@ img {
   display: block;
 }
 
-:focus-visible {
-  outline: 2px solid var(--acento);
-  outline-offset: 3px;
-}
-
-/* ---------- estrutura das páginas ---------- */
-
 .pagina {
-  max-width: 1120px;
+  max-width: 1100px;
   margin: 0 auto;
-  padding: 40px 40px 72px;
+  padding: 40px;
 }
 
 .banner {
   width: 100%;
   aspect-ratio: 2087 / 753;
   object-fit: cover;
-  border-radius: var(--raio);
-  margin-bottom: 40px;
+  border-radius: 4px;
+  margin-bottom: 32px;
 }
 
-.secao {
-  margin-top: 48px;
+.bloco {
+  margin-bottom: 32px;
 }
 
-.secao:first-of-type {
-  margin-top: 0;
-}
-
-.titulo-secao {
-  font-family: var(--serif);
-  font-size: 26px;
+.bloco h1,
+.bloco h2 {
+  font-size: 16px;
   font-weight: 600;
-  margin: 0 0 20px;
+  margin: 0 0 12px;
 }
 
-.rotulo {
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--tinta-fraca);
-  margin: 0 0 8px;
-}
-
-.texto {
-  font-size: 15px;
-  line-height: 1.65;
-  color: var(--tinta-suave);
-  max-width: 68ch;
+.bloco > p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #444;
   margin: 0;
+  max-width: 720px;
 }
-
-/* ---------- componentes reaproveitados ---------- */
 
 .botao {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 9px 16px;
+  display: inline-block;
+  padding: 8px 16px;
   border: 1px solid #ccc;
   border-radius: 6px;
   font-size: 14px;
   font-weight: 500;
-  background: var(--fundo);
-  transition: border-color 0.15s, background 0.15s, color 0.15s;
+  text-align: center;
 }
 
 .botao:hover {
-  border-color: var(--tinta);
-}
-
-.botao.cheio {
-  background: var(--tinta);
-  border-color: var(--tinta);
-  color: #fff;
-}
-
-.botao.cheio:hover {
-  background: #333;
+  border-color: #111;
 }
 
 .card {
-  border: 1px solid var(--linha);
-  border-radius: var(--raio);
-  padding: 20px;
-  background: var(--fundo);
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
 }
 
 .card-topo {
   display: flex;
   justify-content: space-between;
-  align-items: baseline;
   gap: 12px;
-  margin-bottom: 6px;
-}
-
-.card-topo strong {
-  font-size: 15px;
-  font-weight: 600;
-}
-
-.periodo {
-  font-size: 13px;
-  color: var(--tinta-fraca);
-  white-space: nowrap;
-  font-variant-numeric: tabular-nums;
+  margin-bottom: 8px;
+  font-size: 14px;
 }
 
 .card .local {
   font-size: 13px;
-  color: var(--tinta-fraca);
-  margin: 0 0 10px;
+  color: #777;
+  margin: 0 0 8px;
 }
 
 .card p {
-  font-size: 14px;
-  line-height: 1.6;
-  color: var(--tinta-suave);
+  font-size: 13px;
+  line-height: 1.5;
+  color: #555;
   margin: 0;
+}
+
+.lista {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #555;
 }
 
 .tags {
@@ -169,24 +112,10 @@ img {
 
 .tags li {
   font-size: 12px;
-  font-weight: 500;
   padding: 4px 10px;
-  border-radius: 999px;
-  background: var(--superficie);
-  border: 1px solid var(--linha);
-  color: var(--tinta-suave);
-}
-
-.lista {
-  margin: 0;
-  padding-left: 18px;
-  font-size: 14px;
-  line-height: 1.6;
-  color: var(--tinta-suave);
-}
-
-.lista li + li {
-  margin-top: 6px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  color: #444;
 }
 
 .grade {
@@ -197,18 +126,10 @@ img {
 
 @media (max-width: 760px) {
   .pagina {
-    padding: 24px 20px 56px;
-  }
-
-  .banner {
-    margin-bottom: 28px;
+    padding: 24px 20px;
   }
 
   .grade {
     grid-template-columns: 1fr;
-  }
-
-  .titulo-secao {
-    font-size: 22px;
   }
 }
