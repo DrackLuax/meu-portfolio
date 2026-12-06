@@ -1,8 +1,22 @@
-# Protótipo de Portfólio Profissional
+# Portfólio Profissional · Leonardo Fontinele
 
-Repositório oficial do protótipo do meu portfólio profissional, desenvolvido no 
-Figma como etapa de wireframe/design antes da construção do portfólio real.
-Utilizando Angular para desenvolvimento total do portifólio.
+Meu portfólio profissional: suporte de TI, infraestrutura e segurança, com experiência, projetos e formação.
+O design começou como wireframe no Figma e o site foi desenvolvido em Angular.
+
+**Acesse:** https://drackluax.github.io/meu-portfolio/
+
+## ▶️ Rodar localmente
+
+```bash
+npm install
+npm start
+```
+
+Abra http://localhost:4200. O conteúdo (textos, projetos, formação e contatos) fica em `src/app/data/perfil.ts`.
+
+## 🚀 Publicação
+
+A cada push na branch `main`, o GitHub Actions (`.github/workflows/deploy.yml`) gera o site estático e publica no GitHub Pages.
 
 ## 🔗 Link do Figma
 
@@ -32,7 +46,8 @@ Layout e direção visual inspirados em referências pesquisadas no Dribbble, ut
 
 ## 📬 Contato
 
-- E-mail: leonardo.fontinele@aluno.senai.br
+- E-mail: leonardoqfontinele@gmail.com
+- LinkedIn: [linkedin.com/in/leonardofontinele](https://www.linkedin.com/in/leonardofontinele/)
 - GitHub: [github.com/DrackLuax](https://github.com/DrackLuax)
 
 ## Prints
