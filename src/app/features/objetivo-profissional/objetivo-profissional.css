@@ -1,87 +1,9 @@
-.destaque {
-  font-family: var(--serif);
-  font-size: 22px;
-  line-height: 1.5;
-  max-width: 40ch;
-  margin: 0;
-}
-
-.caminho {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
-  counter-reset: passo;
-}
-
-.caminho li {
-  counter-increment: passo;
-  border-top: 2px solid var(--tinta);
-  padding-top: 14px;
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
-
-.caminho li::before {
-  content: '0' counter(passo);
-  font-size: 12px;
-  font-weight: 600;
-  color: var(--acento);
-  letter-spacing: 0.08em;
-}
-
-.caminho strong {
-  font-size: 16px;
-}
-
-.caminho span {
+.lista {
   font-size: 14px;
-  line-height: 1.55;
-  color: var(--tinta-suave);
-}
-
-.foco {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-  display: grid;
-  gap: 10px;
-}
-
-.foco li {
-  display: flex;
-  gap: 12px;
-  align-items: center;
-  font-size: 15px;
-  padding: 12px 16px;
-  border: 1px solid var(--linha);
-  border-radius: 8px;
-}
-
-.foco li::before {
-  content: '';
-  width: 14px;
-  height: 14px;
-  border: 1.5px solid var(--tinta-fraca);
-  border-radius: 4px;
-  flex-shrink: 0;
 }
 
 .acoes {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
-}
-
-@media (max-width: 760px) {
-  .caminho {
-    grid-template-columns: 1fr;
-  }
-
-  .destaque {
-    font-size: 19px;
-  }
+  gap: 12px;
 }

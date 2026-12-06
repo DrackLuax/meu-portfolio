@@ -1,14 +1,14 @@
 <section class="pagina">
-  <img src="assets/img/projeto1.webp" alt="" class="banner">
+  <img src="assets/img/projeto1.png" alt="Objetivo" class="banner">
 
-  <div class="secao">
-    <h1 class="titulo-secao">Objetivo profissional</h1>
-    <p class="destaque">{{ objetivo.texto }}</p>
+  <div class="bloco">
+    <h1>Objetivo profissional</h1>
+    <p>{{ objetivo.texto }}</p>
   </div>
 
-  <div class="grade secao">
+  <div class="grade bloco">
     <div class="card">
-      <h2 class="rotulo">Onde quero atuar</h2>
+      <div class="card-topo"><strong>Áreas de interesse</strong></div>
       <ul class="tags">
         @for (a of objetivo.areas; track a) {
           <li>{{ a }}</li>
@@ -16,32 +16,23 @@
       </ul>
     </div>
     <div class="card">
-      <h2 class="rotulo">Disponibilidade</h2>
+      <div class="card-topo"><strong>Disponibilidade</strong></div>
       <p>{{ objetivo.disponibilidade }}</p>
     </div>
   </div>
 
-  <div class="secao">
-    <h2 class="titulo-secao">O caminho</h2>
-    <ol class="caminho">
-      <li><strong>Suporte N1/N2</strong><span>Atender usuários, resolver chamados e conhecer a infraestrutura por dentro.</span></li>
-      <li><strong>Infraestrutura</strong><span>Redes, servidores Windows e Linux, Active Directory e monitoramento.</span></li>
-      <li><strong>SOC · Blue Team</strong><span>Monitorar, detectar e responder a incidentes de segurança.</span></li>
-    </ol>
-  </div>
-
-  <div class="secao">
-    <h2 class="titulo-secao">Estudando agora</h2>
-    <ul class="foco">
+  <div class="bloco">
+    <h2>O que estou estudando</h2>
+    <ul class="lista">
       @for (f of objetivo.foco; track f) {
         <li>{{ f }}</li>
       }
     </ul>
   </div>
 
-  <div class="secao acoes">
-    <a [href]="linkedin" target="_blank" rel="noopener" class="botao cheio">Falar no LinkedIn</a>
-    <a [href]="whatsapp" target="_blank" rel="noopener" class="botao">Chamar no WhatsApp</a>
-    <a routerLink="/experiencia" class="botao">Ver experiência e projetos →</a>
+  <div class="acoes">
+    <a [href]="linkedin" target="_blank" rel="noopener" class="botao">LinkedIn</a>
+    <a [href]="whatsapp" target="_blank" rel="noopener" class="botao">WhatsApp</a>
+    <a routerLink="/experiencia" class="botao">Experiência e Projetos</a>
   </div>
 </section>

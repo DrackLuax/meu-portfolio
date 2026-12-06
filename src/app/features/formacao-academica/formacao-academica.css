@@ -1,55 +1,5 @@
-.tres {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 24px;
-}
-
-.itens {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-  display: grid;
-  gap: 12px;
-}
-
-.itens li {
+.habilidades {
   display: flex;
   flex-direction: column;
-  gap: 2px;
-  font-size: 15px;
-}
-
-.itens span {
-  font-size: 13px;
-  color: var(--tinta-fraca);
-}
-
-.habilidades {
-  border-top: 1px solid var(--linha);
-}
-
-.linha {
-  display: grid;
-  grid-template-columns: 200px minmax(0, 1fr);
-  gap: 16px;
-  align-items: start;
-  padding: 16px 0;
-  border-bottom: 1px solid var(--linha);
-}
-
-.linha h3 {
-  font-size: 15px;
-  font-weight: 600;
-  margin: 4px 0 0;
-}
-
-@media (max-width: 760px) {
-  .tres {
-    grid-template-columns: 1fr;
-  }
-
-  .linha {
-    grid-template-columns: 1fr;
-    gap: 10px;
-  }
+  gap: 12px;
 }

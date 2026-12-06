@@ -1,12 +1,12 @@
 <section class="pagina">
-  <img src="assets/img/projeto2.webp" alt="" class="banner">
+  <img src="assets/img/projeto2.png" alt="Experiência e Projetos" class="banner">
 
-  <div class="secao">
-    <h1 class="titulo-secao">Experiência</h1>
-    <article class="card experiencia">
+  <div class="bloco">
+    <h1>Experiência</h1>
+    <div class="card">
       <div class="card-topo">
         <strong>{{ experiencia.titulo }}</strong>
-        <span class="periodo">{{ experiencia.periodo }}</span>
+        <span>{{ experiencia.periodo }}</span>
       </div>
       <p class="local">{{ experiencia.local }}</p>
       <ul class="lista">
@@ -14,17 +14,19 @@
           <li>{{ t }}</li>
         }
       </ul>
-      <a [href]="experiencia.link" target="_blank" rel="noopener" class="botao">Ver o site da empresa ↗</a>
-    </article>
+      <a [href]="experiencia.link" target="_blank" rel="noopener" class="botao">Site da empresa</a>
+    </div>
   </div>
 
-  <div class="secao">
-    <h2 class="titulo-secao">Projetos</h2>
+  <div class="bloco">
+    <h2>Projetos</h2>
     <div class="grade">
       @for (p of projetos; track p.titulo) {
-        <article class="card projeto">
-          <p class="rotulo">{{ p.tipo }}</p>
-          <h3>{{ p.titulo }}</h3>
+        <div class="card projeto">
+          <div class="card-topo">
+            <strong>{{ p.titulo }}</strong>
+            <span>{{ p.tipo }}</span>
+          </div>
           <p>{{ p.descricao }}</p>
           <ul class="lista">
             @for (d of p.destaques; track d) {
@@ -36,8 +38,8 @@
               <li>{{ s }}</li>
             }
           </ul>
-          <a [href]="p.link" target="_blank" rel="noopener" class="botao">{{ p.rotuloLink }} ↗</a>
-        </article>
+          <a [href]="p.link" target="_blank" rel="noopener" class="botao">{{ p.rotuloLink }}</a>
+        </div>
       }
     </div>
   </div>
