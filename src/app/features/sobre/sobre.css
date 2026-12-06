@@ -70,6 +70,20 @@
   transition: background 0.2s, color 0.2s;
 }
 
+.curriculo {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  align-self: flex-start;
+  padding: 8px 14px;
+  border: 1px solid var(--preto);
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  transition: background 0.2s, color 0.2s;
+}
+
+.curriculo:hover,
 .contato:hover {
   background: var(--preto);
   color: #fff;

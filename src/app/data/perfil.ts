@@ -59,7 +59,7 @@ export const OBJETIVO = {
   texto:
     'Conquistar minha primeira vaga em suporte de TI (N1/N2) para ganhar experiência em ambientes reais ' +
     'e evoluir para a área de segurança, como analista de SOC.',
-  areas: ['Suporte N1/N2', 'Infraestrutura', 'NOC', 'SOC'],
+  areas: ['Suporte N1/N2', 'Service Desk', 'Help Desk', 'Infraestrutura', 'NOC', 'SOC'],
   disponibilidade:
     'Presencial em Campinorte, Uruaçu e cidades da região do norte de Goiás, ou remoto.',
   foco: [
@@ -219,7 +219,7 @@ export const HABILIDADES: { area: string; itens: string[] }[] = [
   },
   {
     area: 'Sistemas',
-    itens: ['Windows Server', 'Active Directory', 'Suporte ao usuário', 'Montagem de computadores', 'Diagnóstico de hardware e software', 'Microsoft Office'],
+    itens: ['Windows 10/11', 'Windows Server', 'Active Directory', 'Suporte ao usuário', 'Montagem e manutenção de computadores', 'Impressoras em rede', 'Diagnóstico de hardware e software', 'Microsoft Office'],
   },
   {
     area: 'Segurança (em estudo)',
