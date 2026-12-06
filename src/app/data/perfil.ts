@@ -23,8 +23,8 @@ export interface Item {
 
 export const PERFIL = {
   nome: 'Leonardo Fontinele',
-  cargo: 'Suporte de TI e Infraestrutura · Técnico em Redes',
-  meta: 'Rumo a Analista SOC (Blue Team)',
+  cargo: 'Técnico em Redes de Computadores',
+  meta: 'Suporte de TI e Infraestrutura',
   local: 'Campinorte (GO)',
   resumo:
     'Técnico em Redes de Computadores pelo IFAP, com foco em suporte de TI, infraestrutura e operações de segurança. ' +
@@ -73,8 +73,8 @@ export const OBJETIVO = {
 
 export const EXPERIENCIA: Item & { tarefas: string[]; link: string } = {
   titulo: 'Estagiário Auxiliar de Informática',
-  local: 'Cabo Norte Topografia e Georreferenciamento · Macapá (AP)',
-  periodo: 'Out 2026 – atual',
+  local: 'Cabo Norte Topografia e Georreferenciamento, Macapá (AP)',
+  periodo: 'Out/2026 - atual',
   tarefas: [
     'Montei e configurei a rede do escritório, com testes de conectividade e resolução de problemas',
     'Montei computadores e instalei sistemas operacionais, drivers e programas de trabalho',
@@ -93,7 +93,7 @@ export const PROJETOS: Projeto[] = [
       'App de celular que lê o código de barras ou o número impresso (OCR) da plaqueta de patrimônio e diz, por voz e cor, ' +
       'se o livro está na lista de doação. Feito para a triagem do acervo de uma biblioteca institucional.',
     destaques: [
-      'Funciona sem internet; nenhum dado sai do celular',
+      'Funciona sem internet e nenhum dado sai do celular',
       'Lista confidencial fora do repositório',
       '27 testes automatizados',
     ],
@@ -177,13 +177,13 @@ export const FORMACAO: Item[] = [
   {
     titulo: 'Técnico em Redes de Computadores',
     local: 'Instituto Federal do Amapá (IFAP)',
-    periodo: '2023 – 2025',
+    periodo: '2023 - 2025',
     descricao:
       'Infraestrutura de redes, configuração de dispositivos, protocolos de comunicação e fundamentos de segurança da informação.',
   },
   {
     titulo: 'Programador Full Stack',
-    local: 'SENAI · Programa Autonomia e Renda Petrobras',
+    local: 'SENAI, Programa Autonomia e Renda Petrobras',
     periodo: '2026',
     descricao: 'Lógica de programação, front-end e back-end, com Projeto Integrador em equipe.',
   },
@@ -198,7 +198,7 @@ export const CONQUISTAS: Item[] = [
   { titulo: 'Medalha de Ouro', local: 'Olimpíada Nacional de Ciências (ONC)', periodo: '2024' },
 ];
 
-export const IDIOMAS = ['Português · nativo', 'Inglês · intermediário (B1)'];
+export const IDIOMAS = ['Português (nativo)', 'Inglês intermediário (B1)'];
 
 export const HABILIDADES: { area: string; itens: string[] }[] = [
   {
